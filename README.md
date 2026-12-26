@@ -50,13 +50,9 @@ Based in Japan. I build full-stack web apps, Windows desktop tools, and iPhone a
 
 
 
+<p align="center">
 
-
-
-
-
-
-
+</p>
 
 ### Storyboard
 
@@ -68,8 +64,8 @@ Personal storyboard app for YouTube videos and Shorts. It runs on iPhone, iPad, 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/navdeeps120/navdeeps120/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/navdeeps120/navdeeps120/output/github-contribution-grid-snake.svg" />
-    <img alt="Navdeep Singh contribution snake" src="https://raw.githubusercontent.com/navdeeps120/navdeeps120/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snake/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/snake/github-contribution-grid-snake.svg" />
+    <img alt="Navdeep Singh contribution snake" src="assets/snake/github-contribution-grid-snake.svg" width="100%" />
   </picture>
 </p>
