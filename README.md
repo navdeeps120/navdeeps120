@@ -28,10 +28,13 @@ Based in Japan. I build full-stack web apps, Windows desktop tools, and iPhone a
 
 ## About
 
-- Building [Software Engineering Bible](https://github.com/navdeeps120/Software-Engineering-Bible), a first-principles curriculum for production software engineering
-- Public apps: [Yenify](https://github.com/navdeeps120/yenify), a Swift iPhone expense tracker, and [Multi-platform Boilerplate](https://github.com/navdeeps120/Multi-platform-Boilerplate) for React on web, Windows, and mobile
-- Broader work includes internal dashboards and business apps, Electron desktop tools, OCR and document processing, local AI, Expo / React Native apps, and native Swift and C++ utilities
-- I use GitHub Actions to build unsigned iOS IPAs, package Windows desktop apps, and deploy services
+I am a full-stack developer based in Japan. I build software that has to work in real operations: manufacturing and fabrication workspaces, construction and field tools, internal dashboards, and document-heavy business apps.
+
+Most of that work sits across web, desktop, and mobile. I ship React and TypeScript products, Electron and Qt desktop tools, and iPhone and iPad apps in Swift and Expo. The backends I use most are Node.js, Fastify, FastAPI, PostgreSQL, MongoDB, SQLite, and Firebase. I also build local-first tools, including OCR for structural drawings, offline documentation apps, and on-device AI that does not depend on a cloud API.
+
+Right now I am focused on Storyboard, a local storyboard app for YouTube videos and Shorts. In public, I keep [Software Engineering Bible](https://github.com/navdeeps120/Software-Engineering-Bible), a first-principles software engineering curriculum, and I publish apps such as [Yenify](https://github.com/navdeeps120/yenify) and [Multi-platform Boilerplate](https://github.com/navdeeps120/Multi-platform-Boilerplate).
+
+I use GitHub Actions to build unsigned iOS IPAs, package Windows desktop apps, scan containers, and deploy services.
 
 ## Tech stack
 
