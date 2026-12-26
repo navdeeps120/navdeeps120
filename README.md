@@ -129,7 +129,7 @@ A personal iPhone expense tracker. Data stays on the phone.
 ## Contributions
 
 <p align="center">
-  <img alt="3D contribution chart" src="profile-3d-contrib/profile-gitblock.svg" width="100%" />
+  <img alt="3D contribution chart" src="profile-3d-contrib/profile-gitblock-dark.svg" width="100%" />
 </p>
 
 <p align="center">
