@@ -1,15 +1,30 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ascii/banner-dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/ascii/banner-light.gif" />
+    <img alt="Animated ASCII banner for Navdeep" src="assets/ascii/banner-dark.gif" width="100%" />
+  </picture>
+</p>
+
 ## Hi, I'm Navdeep Singh 👋
 
-**Full Stack Developer**
+![Full Stack Developer](https://img.shields.io/badge/Full_Stack_Developer-238636?style=flat-square&logo=github&logoColor=white)
 
 Based in Japan. I build full-stack web apps, Windows desktop tools, and iPhone and iPad apps, and I keep a public software-engineering curriculum.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/navdeepkumarsingh/) [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:Navdeep001x@gmail.com)
 
-**Languages:** Hindi · English · Korean · Japanese
+**Languages I know**
 
-- Currently working on: Storyboard
-- Currently learning: Blender and Filmography
+![Hindi](https://img.shields.io/badge/Hindi-FF9933?style=flat-square) ![English](https://img.shields.io/badge/English-1F6FEB?style=flat-square) ![Korean](https://img.shields.io/badge/Korean-CD2E3A?style=flat-square) ![Japanese](https://img.shields.io/badge/Japanese-BC002D?style=flat-square)
+
+**Currently working on**
+
+![Storyboard](https://img.shields.io/badge/Storyboard-7C3AED?style=flat-square)
+
+**Currently learning**
+
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white) ![Filmography](https://img.shields.io/badge/Filmography-B45309?style=flat-square)
 
 ## About
 
@@ -43,22 +58,6 @@ Based in Japan. I build full-stack web apps, Windows desktop tools, and iPhone a
 | [Software Engineering Bible](https://github.com/navdeeps120/Software-Engineering-Bible) | Production-oriented software engineering curriculum, designed as an Obsidian vault and a public GitHub learning repository. |
 | [Multi-platform Boilerplate](https://github.com/navdeeps120/Multi-platform-Boilerplate) | Vite (React) + Electron + Capacitor starter for developing web, Windows, and mobile apps side by side. |
 | [Yenify](https://github.com/navdeeps120/yenify) | Personal iPhone expense tracker with transfers, cash, budgets, and a Home Screen widget. GitHub Actions builds an unsigned IPA for SideStore. |
-
-## Private works
-
-
-
-
-
-<p align="center">
-
-</p>
-
-### Storyboard
-
-Personal storyboard app for YouTube videos and Shorts. It runs on iPhone, iPad, and Windows, and keeps projects on the device. GitHub Actions builds an unsigned iOS IPA and a Windows installer.
-
-![Storyboard frame editor](assets/storyboard/editor.png)
 
 ## Contribution snake
 
