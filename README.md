@@ -1,12 +1,22 @@
 ## Hi, I'm Navdeep Singh 👋
 
+**Full Stack Developer**
+
 Based in Japan. I build full-stack web apps, Windows desktop tools, and iPhone and iPad apps, and I keep a public software-engineering curriculum.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/navdeepkumarsingh/) [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:Navdeep001x@gmail.com)
+
+**Languages:** Hindi · English · Korean · Japanese
+
+- Currently working on: Storyboard
+- Currently learning: Blender and Filmography
 
 ## About
 
 - Building [Software Engineering Bible](https://github.com/navdeeps120/Software-Engineering-Bible), a first-principles curriculum for production software engineering
 - Public apps: [Yenify](https://github.com/navdeeps120/yenify), a Swift iPhone expense tracker, and [Multi-platform Boilerplate](https://github.com/navdeeps120/Multi-platform-Boilerplate) for React on web, Windows, and mobile
 - Broader work includes internal dashboards and business apps, Electron desktop tools, OCR and document processing, local AI, Expo / React Native apps, and native Swift and C++ utilities
+- I use GitHub Actions to build unsigned iOS IPAs, package Windows desktop apps, and deploy services
 
 ## Tech stack
 
@@ -32,29 +42,34 @@ Based in Japan. I build full-stack web apps, Windows desktop tools, and iPhone a
 | --- | --- |
 | [Software Engineering Bible](https://github.com/navdeeps120/Software-Engineering-Bible) | Production-oriented software engineering curriculum, designed as an Obsidian vault and a public GitHub learning repository. |
 | [Multi-platform Boilerplate](https://github.com/navdeeps120/Multi-platform-Boilerplate) | Vite (React) + Electron + Capacitor starter for developing web, Windows, and mobile apps side by side. |
-| [Yenify](https://github.com/navdeeps120/yenify) | Personal iPhone expense tracker with transfers, cash, budgets, and a Home Screen widget. |
+| [Yenify](https://github.com/navdeeps120/yenify) | Personal iPhone expense tracker with transfers, cash, budgets, and a Home Screen widget. GitHub Actions builds an unsigned IPA for SideStore. |
 
-## GitHub activity
+## Private works
 
-The language chart reflects public repositories.
+
+
+
+
+
+
+
+
+
+
+
+
+### Storyboard
+
+Personal storyboard app for YouTube videos and Shorts. It runs on iPhone, iPad, and Windows, and keeps projects on the device. GitHub Actions builds an unsigned iOS IPA and a Windows installer.
+
+![Storyboard frame editor](assets/storyboard/editor.png)
+
+## Contribution snake
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=navdeeps120&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=navdeeps120&show_icons=true&hide_border=true&theme=default&count_private=true" />
-    <img alt="Navdeep Singh GitHub stats" src="https://github-stats-extended.vercel.app/api?username=navdeeps120&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=navdeeps120&hide_border=true&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=navdeeps120&hide_border=true&theme=default" />
-    <img alt="Navdeep Singh GitHub streak" src="https://streak-stats.demolab.com/?user=navdeeps120&hide_border=true&theme=tokyonight" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=navdeeps120&layout=compact&hide_border=true&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=navdeeps120&layout=compact&hide_border=true&theme=default" />
-    <img alt="Navdeep Singh most used languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=navdeeps120&layout=compact&hide_border=true&theme=tokyonight" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/navdeeps120/navdeeps120/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/navdeeps120/navdeeps120/output/github-contribution-grid-snake.svg" />
+    <img alt="Navdeep Singh contribution snake" src="https://raw.githubusercontent.com/navdeeps120/navdeeps120/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
