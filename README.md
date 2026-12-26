@@ -16,7 +16,6 @@
 </p>
 
 <p align="center">
-
   <img src="https://img.shields.io/badge/Working%20on-Storyboard-7C3AED?style=flat-square&labelColor=161B22" alt="Currently working on Storyboard" />
   <img src="https://img.shields.io/badge/Learning-Blender-E87D0D?style=flat-square&logo=blender&logoColor=white&labelColor=161B22" alt="Currently learning Blender" />
   <img src="https://img.shields.io/badge/Learning-Filmography-B45309?style=flat-square&labelColor=161B22" alt="Currently learning Filmography" />
