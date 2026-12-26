@@ -1,4 +1,8 @@
 <p align="center">
+  <img alt="Landscape header" src="assets/header-landscape.png" width="100%" />
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/ascii/banner-dark.gif" />
     <source media="(prefers-color-scheme: light)" srcset="assets/ascii/banner-light.gif" />
@@ -61,6 +65,16 @@ I use GitHub Actions to build unsigned iOS IPAs, package Windows desktop apps, s
 | [Software Engineering Bible](https://github.com/navdeeps120/Software-Engineering-Bible) | Production-oriented software engineering curriculum, designed as an Obsidian vault and a public GitHub learning repository. |
 | [Multi-platform Boilerplate](https://github.com/navdeeps120/Multi-platform-Boilerplate) | Vite (React) + Electron + Capacitor starter for developing web, Windows, and mobile apps side by side. |
 | [Yenify](https://github.com/navdeeps120/yenify) | Personal iPhone expense tracker with transfers, cash, budgets, and a Home Screen widget. GitHub Actions builds an unsigned IPA for SideStore. |
+
+## Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-view.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="3D contribution chart" src="profile-3d-contrib/profile-night-view.svg" width="100%" />
+  </picture>
+</p>
 
 ## Contribution snake
 
