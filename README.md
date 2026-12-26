@@ -3,6 +3,31 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Role-Full%20Stack%20Developer-238636?style=flat-square&labelColor=161B22" alt="Full Stack Developer" />
+  <img src="https://img.shields.io/badge/Based%20in-Japan-1F6FEB?style=flat-square&labelColor=161B22" alt="Based in Japan" />
+  <img src="https://img.shields.io/badge/Focus-Web%20%E2%80%A2%20Desktop%20%E2%80%A2%20Mobile-238636?style=flat-square&labelColor=161B22" alt="Web, desktop, and mobile" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Spoken-Hindi-FF9933?style=flat-square&labelColor=161B22" alt="Hindi" />
+  <img src="https://img.shields.io/badge/Spoken-English-1F6FEB?style=flat-square&labelColor=161B22" alt="English" />
+  <img src="https://img.shields.io/badge/Spoken-Korean-CD2E3A?style=flat-square&labelColor=161B22" alt="Korean" />
+  <img src="https://img.shields.io/badge/Spoken-Japanese-BC002D?style=flat-square&labelColor=161B22" alt="Japanese" />
+</p>
+
+<p align="center">
+
+  <img src="https://img.shields.io/badge/Working%20on-Storyboard-7C3AED?style=flat-square&labelColor=161B22" alt="Currently working on Storyboard" />
+  <img src="https://img.shields.io/badge/Learning-Blender-E87D0D?style=flat-square&logo=blender&logoColor=white&labelColor=161B22" alt="Currently learning Blender" />
+  <img src="https://img.shields.io/badge/Learning-Filmography-B45309?style=flat-square&labelColor=161B22" alt="Currently learning Filmography" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/navdeepkumarsingh/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=161B22" alt="LinkedIn" /></a>
+  <a href="mailto:Navdeep001x@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=161B22" alt="Email" /></a>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/ascii/banner-dark.gif" />
     <source media="(prefers-color-scheme: light)" srcset="assets/ascii/banner-light.gif" />
@@ -12,23 +37,7 @@
 
 ## Hi, I'm Navdeep Singh 👋
 
-![Full Stack Developer](https://img.shields.io/badge/Full_Stack_Developer-238636?style=flat-square&logo=github&logoColor=white)
-
 Based in Japan. I build full-stack web apps, Windows desktop tools, and iPhone and iPad apps, and I keep a public software-engineering curriculum.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/navdeepkumarsingh/) [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:Navdeep001x@gmail.com)
-
-**Languages I know**
-
-![Hindi](https://img.shields.io/badge/Hindi-FF9933?style=flat-square) ![English](https://img.shields.io/badge/English-1F6FEB?style=flat-square) ![Korean](https://img.shields.io/badge/Korean-CD2E3A?style=flat-square) ![Japanese](https://img.shields.io/badge/Japanese-BC002D?style=flat-square)
-
-**Currently working on**
-
-![Storyboard](https://img.shields.io/badge/Storyboard-7C3AED?style=flat-square)
-
-**Currently learning**
-
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white) ![Filmography](https://img.shields.io/badge/Filmography-B45309?style=flat-square)
 
 ## About
 
@@ -60,11 +69,63 @@ I use GitHub Actions to build unsigned iOS IPAs, package Windows desktop apps, s
 
 ## Featured projects
 
-| Project | Description |
-| --- | --- |
-| [Software Engineering Bible](https://github.com/navdeeps120/Software-Engineering-Bible) | Production-oriented software engineering curriculum, designed as an Obsidian vault and a public GitHub learning repository. |
-| [Multi-platform Boilerplate](https://github.com/navdeeps120/Multi-platform-Boilerplate) | Vite (React) + Electron + Capacitor starter for developing web, Windows, and mobile apps side by side. |
-| [Yenify](https://github.com/navdeeps120/yenify) | Personal iPhone expense tracker with transfers, cash, budgets, and a Home Screen widget. GitHub Actions builds an unsigned IPA for SideStore. |
+<p align="center">
+  <a href="https://github.com/navdeeps120/Software-Engineering-Bible">
+    <img src="assets/projects/software-engineering-bible.png" alt="Software Engineering Bible" width="32%" />
+  </a>
+  <a href="https://github.com/navdeeps120/Multi-platform-Boilerplate">
+    <img src="assets/projects/multi-platform-boilerplate.png" alt="Multi-platform Boilerplate" width="32%" />
+  </a>
+  <a href="https://github.com/navdeeps120/yenify">
+    <img src="assets/projects/yenify.png" alt="Yenify" width="32%" />
+  </a>
+</p>
+
+<details>
+<summary><strong>Software Engineering Bible — Features & technical highlights</strong></summary>
+
+A production-oriented software engineering curriculum, designed as an Obsidian vault and a public GitHub learning repository.
+
+- First-principles notes that move from concept to implementation, optimization, and documentation
+- Learning path built around understanding, implementing, optimizing, and teaching
+- Public roadmap covering systems, SaaS, and production engineering topics
+
+**Skills:** curriculum design, technical writing, and systems thinking.
+
+[View project repository](https://github.com/navdeeps120/Software-Engineering-Bible)
+
+</details>
+
+<details>
+<summary><strong>Multi-platform Boilerplate — Features & technical highlights</strong></summary>
+
+A Vite React starter for developing web, Windows, and mobile apps side by side.
+
+- Shared React app for web, Electron desktop, and Capacitor mobile
+- Separate shells for browser, Windows, Android, and iOS
+- Ready scripts for local development across those targets
+
+**Skills:** React, Vite, Electron, and Capacitor.
+
+[View project repository](https://github.com/navdeeps120/Multi-platform-Boilerplate)
+
+</details>
+
+<details>
+<summary><strong>Yenify — Features & technical highlights</strong></summary>
+
+A personal iPhone expense tracker. Data stays on the phone.
+
+- Bank, card, and cash accounts, with optional currency conversion
+- Own-account transfers, ATM withdrawals, and transfers to other people
+- Monthly category budgets and a Home Screen widget
+- GitHub Actions builds an unsigned IPA for SideStore
+
+**Skills:** Swift, iOS widgets, and GitHub Actions.
+
+[View project repository](https://github.com/navdeeps120/yenify)
+
+</details>
 
 ## Contributions
 
@@ -75,8 +136,6 @@ I use GitHub Actions to build unsigned iOS IPAs, package Windows desktop apps, s
     <img alt="3D contribution chart" src="profile-3d-contrib/profile-night-view.svg" width="100%" />
   </picture>
 </p>
-
-## Contribution snake
 
 <p align="center">
   <picture>
