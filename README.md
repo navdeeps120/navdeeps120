@@ -129,17 +129,9 @@ A personal iPhone expense tracker. Data stays on the phone.
 ## Contributions
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-view.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green-animate.svg" />
-    <img alt="3D contribution chart" src="profile-3d-contrib/profile-night-view.svg" width="100%" />
-  </picture>
+  <img alt="3D contribution chart" src="profile-3d-contrib/profile-gitblock.svg" width="100%" />
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/snake/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/snake/github-contribution-grid-snake.svg" />
-    <img alt="Navdeep Singh contribution snake" src="assets/snake/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
+  <img alt="Navdeep Singh contribution snake" src="assets/snake/github-contribution-grid-snake-dark.svg" width="100%" />
 </p>
